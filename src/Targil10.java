@@ -5,7 +5,7 @@ public class Targil10 {
         System.out.print(checkCharInStrings(str1, str2));
 
     }
-
+    // O(n) - סיבוכיות
     public static boolean checkCharInStrings(String str1, String str2){
         char firstStr1 = str1.charAt(0);
         char firstStr2 = str2.charAt(0);

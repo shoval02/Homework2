@@ -2,7 +2,7 @@ public class Tirgol {
     public static void main(String[] args){
 
     }
-
+    // O(n^2) - סיבוכיות
     public static String[] newArray(String[] strArr, char charStr){
        int countChar = 0; // כמות פעמים שהתו קיים במחרוזת
         int countSize = 0; // גודל המערך החדש

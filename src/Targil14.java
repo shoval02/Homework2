@@ -6,7 +6,7 @@ public class Targil14 {
         String str1 = "12345";
         System.out.print(getCombinedString(str, str1));
     }
-
+    // O(n) - סיבוכיות
     public static String getCombinedString(String str, String str1) {
         String newString = " ";
 

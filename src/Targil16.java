@@ -3,7 +3,7 @@ public class Targil16 {
         String str = "abbcc";
         System.out.println(twoChar(str));
     }
-
+    // O(n^2) - סיבוכיות
     public static char twoChar(String str) {
         char twoChar = ' ';
 

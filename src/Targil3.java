@@ -13,6 +13,7 @@ public class Targil3 {
        // System.out.println((Arrays.toString(newArray(array))));
 
     }
+    // O(n^2) - סיבוכיות
 
     public static int[] newArray(int[] array) {
         int[] newArray = new int[array.length];

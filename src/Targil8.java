@@ -4,7 +4,7 @@ public class Targil8 {
         System.out.print(sumNumber(Array1, 12));
 
     }
-
+    // O(n) - סיבוכיות
     public static int sumNumber(int[] array, int number){
         int sum = 0 ;
         for (int i = 0; i < array.length; i++){

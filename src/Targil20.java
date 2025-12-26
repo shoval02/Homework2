@@ -4,7 +4,7 @@ public class Targil20 {
         System.out.println(minChar(str));
 
     }
-
+    // O(n^2) - סיבוכיות
     public static char minChar(String str) {
         int minCount = str.length();
         char min = str.charAt(0);

@@ -7,6 +7,7 @@ public class Targil5 {
         System.out.print(CheckArray(numbers));
     }
 
+    // O(n) - סיבוכיות
     public static int CheckArray(int[] numbers){
 
         int maxNumber = numbers[0];

@@ -5,7 +5,7 @@ public class Targil21 {
         String password = "shova%l123";
         System.out.print(checkStrongPassword(password));
     }
-
+    // O(n) - סיבוכיות
     public static boolean checkStrongPassword(String password) {
         int lenPass = password.length(); //אורך המחרוזת
         System.out.println("len:" + lenPass);

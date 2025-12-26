@@ -4,7 +4,7 @@ public class Targil18 {
         System.out.println(minStr(str));
 
     }
-
+    // O(n) - סיבוכיות
     public static int minStr(String[] str) {
         String min = str[0];
         int minIndex = 0;

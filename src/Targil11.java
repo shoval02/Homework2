@@ -5,7 +5,7 @@ public class Targil11 {
         System.out.print(countChar(ArrayStr ,char1));
 
     }
-
+    // O(n^2) - סיבוכיות
     public static int countChar(String[] ArrayStr , char char1){
         int count = 0;
         for (int i = 0; i < ArrayStr.length; i++){

@@ -7,6 +7,7 @@ public class Targil4 {
 
 
     }
+    // O(n) - סיבוכיות
 
     public static boolean[] returnBooleanArray(int[] array) {
         boolean[] array3 = new boolean[array.length];

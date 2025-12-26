@@ -5,6 +5,7 @@ public class Targil15 {
         printNumberBig();
         }
 
+    // O(1) - סיבוכיות
     public static void printNumberBig(){
         Scanner scanner = new Scanner(System.in);
 

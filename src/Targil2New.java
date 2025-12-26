@@ -3,10 +3,11 @@ import java.util.Arrays;
 public class Targil2New {
     public static void main(String[] args) {
         int[] array1 = new int[]{1, 8, 9};
-        int[] array = new int[]{3, 7, 2};
-        System.out.println(Arrays.toString(newArray(array1, array)));
+        int[] array = new int[]{7, 9, 6, 3};
+
     }
 
+    // O(n) - סיבוכיות
     public static int[] newArray(int[] array1, int[] array2) {
         int[] array3 = new int[array1.length + array2.length];
 

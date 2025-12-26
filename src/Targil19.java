@@ -5,7 +5,7 @@ public class Targil19 {
         char charOne = 'o';
         System.out.println(checkCharInStr(str1,str2,charOne));
     }
-
+    // O(n) - סיבוכיות
     public static String checkCharInStr (String str1, String str2 , char charOne){
         String strMaxChar = str1;
         int countStr1 = 0;

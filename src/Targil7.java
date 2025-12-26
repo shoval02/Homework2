@@ -6,7 +6,7 @@ public class Targil7 {
         System.out.print(Arrays.toString(newArrayX3(newArrayX3)));
 
     }
-
+    // O(n) - סיבוכיות
     public static int[] newArrayX3 (int[] Array){
         int num = 3;
         int[] newArrayX3 = new int[Array.length];

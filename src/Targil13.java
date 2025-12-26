@@ -5,7 +5,7 @@ public class Targil13 {
         System.out.println(reverseStr(str));
 
     }
-
+    // O(n) - סיבוכיות
     public static String reverseStr(String str){
         String newStr = " ";
         for (int i = str.length()-1; i >= 0; i--){

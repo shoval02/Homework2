@@ -6,7 +6,7 @@ public class Targil9 {
         System.out.print(Arrays.toString(countArray(ArrayOriginal, 50)));
 
     }
-
+    // O(n) - סיבוכיות
     public static int[] countArray( int[] array, int number){
         int [] newArray = new  int[3];
         int countSmall = 0;

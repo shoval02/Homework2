@@ -5,7 +5,7 @@ public class Targil6 {
 
 
     }
-
+    // O(n) - סיבוכיות
     public static int numberInArray(int[] Array , int number){
         int count = 0;
         for(int i = 0; i < Array.length; i++){

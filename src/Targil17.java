@@ -7,7 +7,7 @@ public class Targil17 {
         System.out.println(Arrays.toString(changeChar(str)));
 
     }
-
+    // O(n) - סיבוכיות
     public static String[] changeChar(String[] str){
        for (int i =0; i < str.length; i++){
            str[i]= str[i].replace("a","c");
